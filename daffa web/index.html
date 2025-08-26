@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Website Otomotif</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #b71c1c;
+            padding: 10px 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        
+        .nav-links a.active {
+            background-color: #ff5252;
+        }
+        
+        .page-content {
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .welcome {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .welcome h2 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+        
+        .feature {
+            flex-basis: 30%;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .feature h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        .article {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .article h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+            
+            .feature {
+                flex-basis: 100%;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Otomotif</h1>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="artikel.html">Artikel 1</a></li>
+                <li><a href="artikel2.html">Artikel 2</a></li>
+                <li><a href="artikel3.html">Artikel 3</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="page-content">
+            <div class="welcome">
+                <h2>Selamat Datang di Website Otomotif</h2>
+                <p>Temukan informasi terbaru seputar dunia otomotif</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>Merawat Mesin Mobil Agar Awet</h3>
+                    <a href="artikel.html"><img src="merawat mesin.jpg" width="200"></a>
+                </div>
+                <div class="feature">
+                    <h3>Sistem Kemudi</h3>
+                    <a href="artikel2.html"><img src="sistem komudi.jpg" width="200"></a>
+                </div>
+                <div class="feature">
+                    <h3>Mobil Listrik</h3>
+                    <a href="artikel3.html"><img src="mobil.jpg" width="200"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

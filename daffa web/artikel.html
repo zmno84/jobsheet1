@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel - Website Otomotif</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #b71c1c;
+            padding: 10px 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        
+        .nav-links a.active {
+            background-color: #ff5252;
+        }
+        
+        .page-content {
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .article {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .article h2 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        .article h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-links li {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Otomotif</h1>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel.html" class="active">Artikel 1</a></li>
+                <li><a href="artikel2.html">Artikel 2</a></li>
+                <li><a href="artikel3.html">Artikel 3</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="page-content">
+            <h2>Artikel Otomotif</h2>
+            
+            <div class="article">
+                <h3>Merawat Mesin Mobil Agar Awet</h3>
+
+                <a href="index.html"><img src="merawat mesin.jpg"></a>
+                <p>Perawatan rutin adalah kunci utama menjaga mesin mobil tetap awet dan berperform optimal. Hal terpenting yang harus selalu diperhatikan adalah penggantian oli mesin dan filter oli secara berkala sesuai rekomendasi buku panduan pemilik kendaraan. Oli berfungsi sebagai pelumas dan pendingin untuk komponen mesin yang bergesekan. Oli yang sudah lama akan kehilangan kekentalannya dan terkontaminasi kotoran logam, yang dapat menyebabkan gesekan berlebih dan keausan dini. Selalu gunakan jenis dan spesifikasi oli yang tepat untuk mesin mobil Anda. Selain itu, perhatikan juga kondisi filter udara karena filter yang kotor akan membatasi aliran udara yang crucial untuk proses pembakaran, membuat mesin bekerja lebih keras dan boros bahan bakar.</p>
+                <br>
+                <p>Pemeriksaan komponen pendukung lainnya juga tak kalah vital untuk kesehatan mesin. Pastikan sistem pendingin berfungsi dengan baik dengan rutin memeriksa level cairan radiator dan kondisi selang-selangnya. Mesin yang sering overheated (kepanasan) dapat menyebabkan kerusakan parah dan sangat costly untuk diperbaiki. Terakhir, gunakanlah bahan bakar dengan oktan yang sesuai yang direkomendasikan untuk mobil Anda. Bahan bakar dengan kualitas rendah dapat menimbulkan kerak pada ruang bakar dan menurunkan performa. Dengan disiplin melakukan perawatan ini, mesin mobil akan terlindungi dari keausan dini dan tetap handal dalam jangka panjang.</p>
+                <h1>5 Tips Merawat Mesin Mobil Agar Awet</h1>
+        
+        <table border="4">
+            <thead>
+                <tr>
+                    <th width="10%">No</th>
+                    <th>Tips Perawatan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="tip-number">1</td>
+                    <td>Ganti oli secara berkala sesuai rekomendasi pabrikan</td>
+                </tr>
+                <tr>
+                    <td class="tip-number">2</td>
+                    <td>Periksa level cairan pendingin secara rutin</td>
+                </tr>
+                <tr>
+                    <td class="tip-number">3</td>
+                    <td>Gunakan bahan bakar dengan oktan yang sesuai</td>
+                </tr>
+                <tr>
+                    <td class="tip-number">4</td>
+                    <td>Lakukan tune-up secara berkala</td>
+                </tr>
+                <tr>
+                    <td class="tip-number">5</td>
+                    <td>Panaskan mobil sebelum digunakan, terutama di pagi hari</td>
+                </tr>
+            </tbody>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

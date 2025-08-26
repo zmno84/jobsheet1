@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel - Website Otomotif</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #b71c1c;
+            padding: 10px 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        
+        .nav-links a.active {
+            background-color: #ff5252;
+        }
+        
+        .page-content {
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .article {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .article h2 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        .article h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-links li {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Otomotif</h1>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel.html">Artikel 1</a></li>
+                <li><a href="artikel2.html">Artikel 2</a></li>
+                <li><a href="artikel3.html" class="active">Artikel 3</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="page-content">
+            <h2>Artikel Otomotif</h2>
+            
+            <div class="article">
+                <h3>Mobil Listrik</h3>
+                <a href="index.html"><img src="mobil.jpg"></a>
+                <p>Mobil listrik (Electric Vehicle/EV) menggerakkan rodanya menggunakan satu atau lebih motor listrik yang dialiri energi dari baterai isi ulang, menggantikan fungsi mesin pembakaran internal yang menggunakan bahan bakar fosil. Jantung dari kendaraan listrik adalah paket baterai berkapasitas tinggi, biasanya jenis lithium-ion, yang menyimpan energi listrik DC. Sebuah komponen kunci bernama inverter bertugas mengubah arus DC dari baterai menjadi arus AC untuk menggerakkan motor listrik, sekaligus mengatur jumlah daya yang dikirim sesuai dengan permintaan pengemudi pada pedal akselerator. Keunggulan utama sistem ini adalah torsi instan, di mana tenaga penuh dapat langsung dirasakan saat pedal diinjak, menghasilkan akselerasi yang sangat responsif dan halus tanpa perlu perpindahan gigi.</p>
+                <br>
+                <p>Selain performa yang responsif, mobil listrik menawarkan efisiensi energi yang jauh lebih tinggi dibandingkan mobil konvensional, dimana sekitar 85-90% energi dari baterai dapat digunakan untuk menggerakkan roda, sementara mesin bensin hanya sekitar 25-30%. Keunggulan lainnya adalah emisi nol pada saat operasional, yang sangat mengurangi polusi udara dan kebisingan. Perkembangan teknologi terus berfokus pada peningkatan kapasitas baterai untuk menambah jangkauan jarak tempuh (range) dan pengurangan waktu charging, serta pengembangan infrastruktur stasiun pengisian cepat (fast charging) untuk mendukung kenyamanan dan kepraktisan berkendara bagi para pemiliknya.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
